@@ -1,0 +1,62 @@
+.quote-section {
+    padding: 6rem 2rem;
+    background: linear-gradient(180deg, #0D1620 0%, #1B2838 50%, #0D1620 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.quote-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #D4AF37, transparent);
+}
+
+.quote-section::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #D4AF37, transparent);
+}
+
+.quote-container {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.quote-decoration {
+    font-size: 2rem;
+    color: #D4AF37;
+    margin-bottom: 2rem;
+    opacity: 0.8;
+}
+
+.quote-decoration.bottom {
+    margin-bottom: 0;
+    margin-top: 2rem;
+}
+
+.quote-text {
+    font-family: var(--font-heading);
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+    font-weight: 400;
+    font-style: italic;
+    color: #FDF5E6;
+    line-height: 1.6;
+    margin: 0 0 1.5rem;
+}
+
+.quote-author {
+    font-family: var(--font-body);
+    font-size: 1rem;
+    color: #D4AF37;
+    font-style: normal;
+    letter-spacing: 0.1em;
+}

@@ -1,0 +1,48 @@
+.wishes-section {
+    padding: 5rem 1rem;
+    background: linear-gradient(180deg, #FFFEF2 0%, #FDF5E6 50%, #FFFEF2 100%);
+}
+
+.wishes-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.wishes-header {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.wishes-header h2 {
+    font-family: var(--font-heading);
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    color: #0D1620;
+    margin-bottom: 1rem;
+}
+
+.wishes-header .decorative-line {
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: linear-gradient(90deg, #D4AF37, #E6C547);
+    border-radius: 9999px;
+    margin: 0 auto 1rem;
+}
+
+.wishes-header p {
+    font-size: 1.125rem;
+    color: #2A3F55;
+}
+
+/* Cards Grid - Simple Flexbox Approach */
+.wishes-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    padding: 0 1rem;
+}
+
+.wishes-grid>div {
+    flex: 0 0 auto;
+}

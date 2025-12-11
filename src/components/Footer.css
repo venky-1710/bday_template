@@ -1,0 +1,54 @@
+.footer {
+    padding: 3rem 2rem;
+    background: #0D1620;
+    text-align: center;
+    position: relative;
+}
+
+.footer-content {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.footer-line {
+    display: block;
+    width: 40px;
+    height: 2px;
+    background: #D4AF37;
+    margin: 0 auto 1.5rem;
+}
+
+.footer-message {
+    font-family: var(--font-heading);
+    font-size: 1.125rem;
+    font-style: italic;
+    color: #F7E7CE;
+    margin-bottom: 1rem;
+}
+
+.footer-copyright {
+    font-size: 0.875rem;
+    color: #F7E7CE;
+    opacity: 0.6;
+}
+
+/* Developer button at corner */
+.developer-tag {
+    position: absolute;
+    bottom: 1rem;
+    right: 1.5rem;
+    font-size: 0.75rem;
+    color: #D4AF37;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border: 1px solid #D4AF37;
+    border-radius: 20px;
+    background: transparent;
+    transition: all 0.3s ease;
+}
+
+.developer-tag:hover {
+    background: #D4AF37;
+    color: #0D1620;
+    box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+}

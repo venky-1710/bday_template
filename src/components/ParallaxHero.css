@@ -1,0 +1,233 @@
+.parallax-hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background: linear-gradient(180deg, #0D1620 0%, #1B2838 50%, #2A3F55 100%);
+}
+
+/* Parallax Layers */
+.parallax-layer {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+.layer-1 {
+    z-index: 1;
+}
+
+.layer-2 {
+    z-index: 2;
+}
+
+.layer-3 {
+    z-index: 3;
+}
+
+/* Decorative Circles */
+.decorative-circle {
+    position: absolute;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(212, 175, 55, 0.2) 0%, transparent 70%);
+}
+
+.circle-1 {
+    width: 600px;
+    height: 600px;
+    top: -200px;
+    right: -100px;
+    animation: pulse-glow 4s ease-in-out infinite;
+}
+
+.circle-2 {
+    width: 400px;
+    height: 400px;
+    bottom: -100px;
+    left: -100px;
+    animation: pulse-glow 4s ease-in-out infinite 2s;
+}
+
+/* Decorative Stars */
+.decorative-star {
+    position: absolute;
+    color: #D4AF37;
+    font-size: 1.5rem;
+    animation: float 3s ease-in-out infinite;
+}
+
+.star-1 {
+    top: 20%;
+    left: 15%;
+    font-size: 2rem;
+}
+
+.star-2 {
+    top: 30%;
+    right: 20%;
+    animation-delay: 1s;
+}
+
+.star-3 {
+    bottom: 30%;
+    left: 25%;
+    animation-delay: 0.5s;
+    font-size: 1.2rem;
+}
+
+.star-4 {
+    bottom: 25%;
+    right: 15%;
+    animation-delay: 1.5s;
+    font-size: 1.8rem;
+}
+
+/* Lottie Container */
+.lottie-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: min(500px, 80vw);
+    height: min(500px, 80vw);
+    opacity: 0.7;
+}
+
+/* Hero Content */
+.hero-content {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    padding: 2rem;
+    max-width: 900px;
+}
+
+.hero-subtitle {
+    display: block;
+    font-family: var(--font-body);
+    font-size: 1rem;
+    font-weight: 300;
+    color: #F7E7CE;
+    text-transform: uppercase;
+    letter-spacing: 0.3em;
+    margin-bottom: 1.5rem;
+    opacity: 0.8;
+}
+
+.hero-title {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    color: #FDF5E6;
+    font-size: clamp(2.5rem, 8vw, 5rem);
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 2rem;
+    text-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+}
+
+.hero-title span {
+    display: inline-block;
+}
+
+.hero-title span.space {
+    width: 0.3em;
+}
+
+/* Recipient Name */
+.hero-recipient {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.hero-recipient h2 {
+    font-family: var(--font-heading);
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+    font-weight: 400;
+    font-style: italic;
+    color: #D4AF37;
+    text-shadow: 0 2px 20px rgba(212, 175, 55, 0.4);
+}
+
+.hero-recipient .decorative-line {
+    width: 80px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #D4AF37, transparent);
+}
+
+/* Scroll Indicator - Centered at bottom */
+.hero-scroll-indicator {
+    position: absolute;
+    bottom: 2rem;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    z-index: 20;
+}
+
+.hero-scroll-indicator>div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.scroll-text {
+    font-size: 0.875rem;
+    color: #F7E7CE;
+    opacity: 0.8;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    margin-bottom: 0.5rem;
+}
+
+.scroll-arrow {
+    font-size: 1.5rem;
+    color: #D4AF37;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero-content {
+        padding: 1rem;
+    }
+
+    .hero-subtitle {
+        font-size: 0.875rem;
+        letter-spacing: 0.2em;
+    }
+
+    .hero-recipient .decorative-line {
+        width: 40px;
+    }
+
+    .lottie-container {
+        width: min(350px, 90vw);
+        height: min(350px, 90vw);
+        opacity: 0.5;
+    }
+
+    .decorative-star {
+        font-size: 1rem;
+    }
+
+    .star-1 {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-recipient {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .hero-recipient .decorative-line {
+        width: 60px;
+    }
+}

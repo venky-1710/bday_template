@@ -1,0 +1,55 @@
+.floating-balloons {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 50;
+    overflow: hidden;
+}
+
+.balloon {
+    position: absolute;
+    border-radius: 50% 50% 50% 50% / 45% 45% 55% 55%;
+    box-shadow:
+        inset -10px -10px 30px rgba(0, 0, 0, 0.1),
+        inset 5px 5px 20px rgba(255, 255, 255, 0.3);
+}
+
+.balloon::before {
+    content: '';
+    position: absolute;
+    top: 10%;
+    left: 20%;
+    width: 25%;
+    height: 35%;
+    background: rgba(255, 255, 255, 0.4);
+    border-radius: 50%;
+    transform: rotate(-30deg);
+}
+
+.balloon-knot {
+    position: absolute;
+    bottom: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    filter: brightness(0.8);
+}
+
+.balloon-string {
+    position: absolute;
+    bottom: -60px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 2px;
+    height: 60px;
+    background: linear-gradient(180deg, #888 0%, transparent 100%);
+}
+
+/* Responsive - fewer balloons on mobile */
+@media (max-width: 768px) {
+    .balloon:nth-child(n+8) {
+        display: none;
+    }
+}

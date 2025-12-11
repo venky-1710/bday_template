@@ -1,0 +1,174 @@
+.personalization-section {
+    padding: var(--space-3xl) var(--space-md);
+    background: linear-gradient(180deg,
+            var(--color-champagne-light) 0%,
+            var(--color-cream) 100%);
+}
+
+.personalization-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.personalization-header {
+    text-align: center;
+    margin-bottom: var(--space-xl);
+}
+
+.personalization-header h2 {
+    font-family: var(--font-heading);
+    font-size: var(--fs-h1);
+    color: var(--color-navy-dark);
+    margin-bottom: var(--space-sm);
+}
+
+.personalization-header .decorative-line {
+    margin: 0 auto var(--space-sm);
+}
+
+.personalization-header p {
+    font-size: var(--fs-body);
+    color: var(--color-navy-light);
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+/* Form Styles */
+.personalization-form {
+    padding: var(--space-xl);
+    margin-bottom: var(--space-xl);
+}
+
+.form-group {
+    margin-bottom: var(--space-lg);
+}
+
+.form-group label {
+    display: block;
+    font-family: var(--font-body);
+    font-size: var(--fs-body);
+    font-weight: 500;
+    color: var(--color-navy);
+    margin-bottom: var(--space-xs);
+}
+
+.required {
+    color: var(--color-gold-dark);
+    margin-left: 4px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: var(--space-sm) var(--space-md);
+    font-family: var(--font-body);
+    font-size: var(--fs-body);
+    color: var(--color-navy);
+    background: var(--color-white);
+    border: 2px solid var(--color-champagne-dark);
+    border-radius: var(--radius-md);
+    transition: all var(--transition-fast);
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: var(--color-navy-light);
+    opacity: 0.5;
+}
+
+.form-group input:hover,
+.form-group textarea:hover {
+    border-color: var(--color-gold);
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--color-gold);
+    box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.2);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.form-hint {
+    display: block;
+    font-size: var(--fs-small);
+    color: var(--color-navy-light);
+    opacity: 0.7;
+    margin-top: var(--space-xs);
+    text-align: right;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: var(--space-md) var(--space-lg);
+    font-size: var(--fs-body);
+    font-weight: 600;
+}
+
+/* Preview Card */
+.preview-card {
+    padding: var(--space-xl);
+    text-align: center;
+    position: relative;
+    border: 2px dashed var(--color-gold);
+    background: linear-gradient(145deg,
+            rgba(255, 255, 255, 0.9) 0%,
+            rgba(247, 231, 206, 0.8) 100%);
+}
+
+.preview-label {
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--color-champagne-light);
+    padding: var(--space-xs) var(--space-md);
+    font-size: var(--fs-small);
+    font-weight: 500;
+    color: var(--color-gold-dark);
+    border-radius: var(--radius-full);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+.preview-title {
+    font-family: var(--font-heading);
+    font-size: var(--fs-h2);
+    color: var(--color-navy-dark);
+    margin-bottom: var(--space-md);
+}
+
+.preview-message {
+    font-size: var(--fs-body);
+    color: var(--color-navy);
+    line-height: 1.8;
+    max-width: 600px;
+    margin: 0 auto var(--space-md);
+    font-style: italic;
+}
+
+.preview-signature {
+    font-family: var(--font-heading);
+    font-size: var(--fs-body);
+    color: var(--color-gold-dark);
+    font-style: italic;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .personalization-section {
+        padding: var(--space-2xl) var(--space-sm);
+    }
+
+    .personalization-form {
+        padding: var(--space-lg);
+    }
+
+    .preview-card {
+        padding: var(--space-lg);
+    }
+}
