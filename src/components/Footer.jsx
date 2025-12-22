@@ -17,7 +17,7 @@ const Footer = () => {
 
             {/* Developer tag at corner */}
             <a
-                href="https://github.com"
+                href="https://venky8086.netlify.app/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="developer-tag"
