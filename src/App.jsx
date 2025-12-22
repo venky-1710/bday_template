@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/react';
 import ParallaxHero from './components/ParallaxHero';
 import WishesSection from './components/WishesSection';
 import QuoteSection from './components/QuoteSection';
@@ -45,6 +46,9 @@ function App() {
 
       {/* Footer */}
       <Footer />
+
+      {/* Vercel Web Analytics */}
+      <Analytics />
     </div>
   );
 }

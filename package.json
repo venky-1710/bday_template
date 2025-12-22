@@ -12,6 +12,7 @@
   "dependencies": {
     "@fontsource/inter": "^5.2.8",
     "@fontsource/playfair-display": "^5.2.8",
+    "@vercel/analytics": "^1.6.1",
     "framer-motion": "^12.23.26",
     "lottie-react": "^2.4.1",
     "react": "^19.2.0",
