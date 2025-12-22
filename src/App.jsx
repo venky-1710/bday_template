@@ -2,7 +2,7 @@ import ParallaxHero from './components/ParallaxHero';
 import WishesSection from './components/WishesSection';
 import QuoteSection from './components/QuoteSection';
 // import CakeSection from './components/CakeSection';
-import FunFactsSection from './components/FunFactsSection';
+// import FunFactsSection from './components/FunFactsSection';
 // import GallerySection from './components/GallerySection';
 // import CountdownSection from './components/CountdownSection';
 import BackgroundMusic from './components/BackgroundMusic';
@@ -34,7 +34,7 @@ function App() {
         {/* <QuoteSection /> */}
 
         {/* Fun Facts Carousel */}
-        <FunFactsSection />
+        {/* <FunFactsSection /> */}
 
         {/* Celebration Gallery */}
         {/* <GallerySection /> */}
