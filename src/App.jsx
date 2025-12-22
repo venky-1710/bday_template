@@ -1,10 +1,10 @@
 import ParallaxHero from './components/ParallaxHero';
 import WishesSection from './components/WishesSection';
 import QuoteSection from './components/QuoteSection';
-import CakeSection from './components/CakeSection';
+// import CakeSection from './components/CakeSection';
 import FunFactsSection from './components/FunFactsSection';
-import GallerySection from './components/GallerySection';
-import CountdownSection from './components/CountdownSection';
+// import GallerySection from './components/GallerySection';
+// import CountdownSection from './components/CountdownSection';
 import BackgroundMusic from './components/BackgroundMusic';
 import Footer from './components/Footer';
 import './App.css';
@@ -22,25 +22,25 @@ function App() {
 
       <main id="main-content">
         {/* Hero Section with Parallax */}
-        <ParallaxHero recipientName="Dear Friend" />
+        <ParallaxHero recipientName="Supraja" />
 
         {/* Birthday Wishes Cards */}
         <WishesSection />
 
         {/* Interactive Birthday Cake */}
-        <CakeSection />
+        {/* <CakeSection /> */}
 
         {/* Inspirational Quote */}
-        <QuoteSection />
+        {/* <QuoteSection /> */}
 
         {/* Fun Facts Carousel */}
         <FunFactsSection />
 
         {/* Celebration Gallery */}
-        <GallerySection />
+        {/* <GallerySection /> */}
 
         {/* Countdown Timer */}
-        <CountdownSection />
+        {/* <CountdownSection /> */}
       </main>
 
       {/* Footer */}
