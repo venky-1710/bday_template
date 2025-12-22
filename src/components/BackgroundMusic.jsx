@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import './BackgroundMusic.css';
+import song from './bday_song.mp3';
 
 const BackgroundMusic = () => {
     const audioRef = useRef(null);
@@ -11,7 +12,7 @@ const BackgroundMusic = () => {
     useEffect(() => {
         const audio = new Audio();
         // Using a working audio URL
-        audio.src = './bday_song.mp3';
+        audio.src = new Audio(song); ;
         audio.loop = true;
         audio.preload = 'auto';
         audioRef.current = audio;
