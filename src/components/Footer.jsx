@@ -22,7 +22,7 @@ const Footer = () => {
                 rel="noopener noreferrer"
                 className="developer-tag"
             >
-                Developed by Developer
+                Developed by Venkat
             </a>
         </footer>
     );
